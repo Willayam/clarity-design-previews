@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page-specific Ask Clarity chats · PR #1790</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;color:#17233a;background:#fff;margin:0}main{max-width:68rem;margin:auto;padding:2rem clamp(1rem,4vw,3rem)}h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15}h2{font-size:1.25rem;margin-top:2rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.2rem}figure{margin:0}img{width:100%;height:auto;border:1px solid #d6dfeb;border-radius:8px}figcaption{margin:.5rem 0 1rem}a{color:#15499e}p,ul{max-width:54rem}code{overflow-wrap:anywhere}table{border-collapse:collapse;max-width:56rem}td,th{text-align:left;vertical-align:top;padding:.65rem .6rem;border-bottom:1px solid #d6dfeb}th:first-child,td:first-child{padding-left:0}footer{margin-top:2rem}
+</style><main><h1>Each Journey Page opens its own Ask chat</h1>
+<p><strong>Verified on the PR #1790 preview</strong> at <code>bfea3b5a4</code>, 7 December 2026. All screenshots use disposable test pages.</p>
+<h2>Switching while Ask works</h2>
+<p>I sent a headline edit and publication request on Nora’s page. The server confirmed the reply was still running when I opened Leo’s page. I reloaded there, then returned to Nora’s page to approve publication and undo the draft edit.</p>
+<div class="grid">
+<figure><img src="page-b.png" alt="Leo's chat has no messages. Its composer offers Write a headline, Add pricing and Add an FAQ."><figcaption>Leo’s editor after reload. His page stayed at draft revision 1. Its saved content and publication state matched the values captured before the turn.</figcaption></figure>
+<figure><img src="page-a.png" alt="Nora's chat shows the edited headline and a Publish approval button."><figcaption>Back on Nora’s page, Ask showed her new headline and a publication approval for her page.</figcaption></figure>
+<figure><img src="undo-on-a.png" alt="Nora's chat shows Undid 1 change, a Redo button and the publication confirmation."><figcaption>After approval, Undo restored Nora’s original draft. Another reload showed Redo and the separate publication confirmation.</figcaption></figure>
+</div>
+<h2>Returning to an unsent draft</h2><p>In a second same-tab run, I left the first page with this text and file still unsent. The second page opened with an empty composer. Both items reappeared when I returned to the first page.</p><img src="restored-composer.png" style="max-width:365px" alt="The restored composer contains Add our agreed next step to this page and the file Discovery notes.txt.">
+<h2>Checks</h2><table><thead><tr><th>Flow</th><th>Observed result</th></tr></thead><tbody>
+<tr><td>Reply after navigation</td><td>Ask recorded one change receipt on Nora’s page. Leo’s chat history was empty.</td></tr>
+<tr><td>Approval and Undo</td><td>The approval became approved. Undo returned “changed”. After reload, the stored receipt showed “undone” and the draft blocks matched the original.</td></tr>
+<tr><td>Editor and Worker regressions</td><td>Both page-switch regression tests failed on the merge base and passed on this commit. Separate tests verified editing a newly created or duplicated page from an existing chat.</td></tr>
+<tr><td>Page history and starters</td><td>In the same browser tab, the second page offered its own starter and listed only its chat. Returning to the first page restored the unsent text and attached text file.</td></tr>
+<tr><td>New page and existing chats</td><td>After chatting on Home, New page opened a clean composer with the Follow-up page starter. A chat sent using the older request format appeared on Home and stayed out of both saved pages’ histories.</td></tr>
+</tbody></table>
+<p>An independent Chrome check confirmed page-specific starters and history, unsent draft restoration, and compatibility with older Home chats. It also checked the mid-turn switch, approval and Undo against the saved results and screenshots. The signed-in browser used the live Ask and page APIs. The primary run recorded zero page exceptions or cleanup errors. It removed its two test pages and chat after verification.</p>
+<footer><a href="https://github.com/Clarity-Video-HQ/clarity/pull/1790">Pull request</a> · <a href="https://pr-1790.clarity-video.workers.dev">Preview</a> · <a href="https://github.com/Clarity-Video-HQ/clarity/actions/runs/47812480052">Preview deployment</a></footer>
+</main></html>
