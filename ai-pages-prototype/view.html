@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page</title><link rel="icon" href="logo.svg"><style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100dvh;display:block}p{font:17px system-ui;padding:40px}</style></head><body><script type="module">
+import{pageDoc}from'./doc.js';import{get,addEvent}from'./store.js';
+const id=new URLSearchParams(location.search).get('p'),p=get(id);
+if(!p?.live){document.body.innerHTML='<p>This page is not published.</p>'}else{document.title=p.title;const f=document.createElement('iframe');f.setAttribute('sandbox','allow-scripts allow-popups allow-forms');f.title=p.title;document.body.append(f);
+addEventListener('message',e=>{if(e.source!==f.contentWindow||!e.data?.clarity)return;const d=e.data,s=(t,x)=>f.contentWindow.postMessage({clarity:1,t,...x},'*');if(d.t==='ready'){s('kit',{kit:p.live.kit});s('stream',{html:p.live.html,done:true});addEvent(id,'open','Opened the page')}if(d.t==='event')addEvent(id,String(d.what).slice(0,20),String(d.detail).slice(0,220))});
+f.srcdoc=await pageDoc({deal:p.deal,ov:p.live.css,mode:'view'})}
+</script></body></html>
