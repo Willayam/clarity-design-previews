@@ -1,0 +1,63 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>From sales call to buyer page</title><meta name=robots content=noindex>
+<style>
+@font-face{font-family:Geist;src:url(Geist400-700.woff2) format("woff2");font-weight:400 700;font-display:block}
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#0f2347}body{font-family:Geist,system-ui,sans-serif;color:#101a2e;overflow:hidden;-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+section{position:absolute;inset:0;width:1920px;height:1080px;background:#eaf0fb;overflow:hidden;visibility:hidden}section.on{visibility:visible}
+section.navy{background:#0f2347;color:#fff}section>video{width:100%;height:100%;display:block}
+h1,h2{font-weight:650;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}h1{font-size:136px}h2{font-size:88px;position:absolute;left:120px;top:104px;width:1600px}
+p{font-size:40px;line-height:1.35;letter-spacing:-.01em;color:#51607c;text-wrap:pretty}.navy p{color:#b8c8e8}
+.src{position:absolute;left:120px;bottom:64px;font-size:26px;width:1500px}
+dl{position:absolute;left:120px;right:120px;top:266px}dl div{display:grid;grid-template-columns:700px 1fr;column-gap:60px;padding:26px 0;border-top:2px solid #c9d5ec;align-items:baseline}
+dt{font-size:44px;font-weight:600;letter-spacing:-.03em;line-height:1.2}dd{margin:0;font-size:38px;line-height:1.35;color:#3c4a66;letter-spacing:-.01em}
+table{position:absolute;left:120px;top:300px;width:1680px;border-collapse:collapse;font-variant-numeric:tabular-nums}th{font-size:32px;font-weight:500;color:#51607c;text-align:left;padding:0 0 22px}td{border-top:2px solid #c9d5ec;padding:26px 0;font-size:42px;letter-spacing:-.02em;color:#3c4a66}td:first-child{color:#101a2e;font-weight:600;width:760px}td:last-child{font-size:64px;font-weight:650;letter-spacing:-.04em;color:#1d4ed8;width:420px}
+ol{list-style:none;padding:0;position:absolute;left:120px;top:560px;width:1680px;display:grid;grid-template-columns:repeat(3,1fr);gap:64px}ol li{border-top:3px solid #4d7dea;padding-top:26px;font-size:44px;font-weight:600;letter-spacing:-.03em;line-height:1.2}ol p{font-size:32px;font-weight:450;margin-top:14px}
+#bar{position:fixed;left:0;bottom:0;height:4px;background:#4d7dea;transition:width .2s}#help{position:fixed;right:20px;bottom:18px;font-size:14px;color:#fff;background:#0f2347d9;padding:9px 13px;border-radius:8px;transition:opacity .5s}
+aside{display:none}
+/* phone: every slide in one scroll */
+.stack{overflow:auto}.stack #stage{position:static;width:auto;height:auto;transform:none}.stack .fit{position:relative;overflow:hidden;margin-bottom:10px}.stack section{visibility:visible;transform-origin:0 0}.stack #bar,.stack #help{display:none}
+/* presenter window */
+.notes{background:#fff;overflow:auto}.notes #stage,.notes #bar,.notes #help{display:none}#pres{padding:44px 52px;max-width:900px}#pres small{font-size:18px;color:#51607c;font-variant-numeric:tabular-nums}#pres h3{font-size:30px;letter-spacing:-.02em;margin:10px 0 22px}#pres p{font-size:27px;line-height:1.5;color:#101a2e;margin-bottom:18px;letter-spacing:0}#pres footer{margin-top:36px;font-size:18px;color:#51607c}
+</style></head><body><div id=stage>
+
+<section class=navy data-t="Cover"><div style="position:absolute;left:120px;top:330px;width:1600px"><h1>From sales call to a page the buyer shares</h1><p style="margin-top:44px;width:1100px">A new way to make pages in Clarity, and a question for Todd.</p></div>
+<aside><p>We’ve been rethinking how reps make pages. I want to show you what it does, then ask you one thing: is this the direction you want?</p><p>Everything you’ll see is the real product, recorded on screen. The sales call and the companies are made up.</p></aside></section>
+
+<section data-t="Today starts empty"><h2 style="width:700px;top:300px">Today, a page starts as empty boxes</h2><p style="position:absolute;left:120px;top:630px;width:640px">The rep just had a great call. Now they have to be a designer and a copywriter.</p><div style="position:absolute;left:880px;top:120px;width:968px;height:840px;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 18px 60px #0f234726"><img src=blank.jpg alt="The empty Clarity page editor" style="position:absolute;left:-67px;top:0;width:1035px"></div>
+<aside><p>This is what a rep gets when they press New page today. A title, a video slot, a button, and boxes to fill.</p><p>There is an AI writer in here already, and we’ll race it against the new one next.</p></aside></section>
+
+<section data-t="Same call, side by side"><video src=race.mp4 muted playsinline preload=auto></video>
+<aside><p>Same call transcript, same request. Today’s Clarity on the left, the new version on the right. This is real time, nothing is sped up.</p><p>The new one shows its first words in under three seconds, and the whole page is there in about seven. The left one is still thinking.</p><p>Let it run until the left page appears. The wait makes the point.</p></aside></section>
+
+<section data-t="What the buyer reads"><video src=pages.mp4 muted playsinline preload=auto></video>
+<aside><p>Both pages carry the same eight facts from the call. Today’s takes 562 words to say them. The new one takes 201.</p><p>Watch the order on the right. Their problem, their goal, how it works, then the price, then what happens next.</p><p>Neither page leaks what was said off the record. In the call, the seller mentions a lower price they could accept. It isn’t on either page.</p></aside></section>
+
+<section data-t="The rep stays in charge"><video src=edit.mp4 muted playsinline preload=auto></video>
+<aside><p>The AI writes the first version. The rep can still click any words and type, or just say what to change.</p><p>Here the rep asks it to take the price out of the intro. That took about seven seconds, and it’s sped up here.</p><p>Then they add their video and publish.</p></aside></section>
+
+<section data-t="What the buyer opens"><video src=phone.mp4 muted playsinline preload=auto></video>
+<aside><p>This is the buyer’s side, on a phone. Video first, one button, and a page that makes sense to someone who wasn’t on the call.</p><p>That’s the person we’re really writing for. Lena is sold. Henrik signs, and all Henrik gets is this link.</p></aside></section>
+
+<section data-t="What we took from you"><h2>What we took from your teaching</h2><dl><div><dt>Start with the buyer’s story</dt><dd>The page opens with their problem and their goal, taken from what they said on the call.</dd></div><div><dt>Confusion loses the deal</dt><dd>Short sections and one button. The example went from 562 words to 201.</dd></div><div><dt>Settle the risk before the price</dt><dd>How it works and their open questions come first. The price section comes after.</dd></div><div><dt>Give them something to share</dt><dd>One link that explains itself to the people who weren’t on the call.</dd></div></dl><p class=src>Drawn from Todd’s public site and interviews. Not from the course itself.</p>
+<aside><p>We built this from what you’ve said publicly, so this is the slide I most want you to correct.</p><p>We couldn’t find the five Momentum Method stages written down anywhere public, so they are not in here yet.</p><p>One honest catch: in this example the AI still put the price in the intro, and the rep took it out. If you want that as a hard rule, we can make it one.</p></aside></section>
+
+<section data-t="What we measured"><h2>What we measured</h2><table><tr><th></th><th>Today</th><th>New version</th></tr><tr><td>Wait for the first words</td><td>10 seconds</td><td>2.7 seconds</td></tr><tr><td>Key facts that reach the page</td><td>79%</td><td>93%</td></tr><tr><td>Wrong claims across 8 pages</td><td>9</td><td>0</td></tr><tr><td>AI cost per page</td><td>0.1 cents</td><td>2.6 cents</td></tr></table><p class=src>Wait: middle result of 9 runs today and 8 on the new version, 23 December. Facts and claims: 8 pages each from made-up sales calls, checked by AI.</p>
+<aside><p>It’s faster, it keeps more of what was said, and in our test it stopped making things up.</p><p>It costs more. About two and a half cents a page instead of a tenth of a cent. A thousand pages is about 26 dollars.</p><p>These are made-up calls and AI checkers. It’s a good sign, not proof that buyers respond.</p></aside></section>
+
+<section class=navy data-t="The question"><h2 style="font-size:136px;top:150px;width:1700px">Is this the direction you want?</h2><ol><li>What would you change on the page?<p>The order, the words, or what’s missing for a buyer who is deciding.</p></li><li>How do the five stages fit?<p>Should each stage get its own kind of page?</p></li><li>Which three real calls do we try first?<p>No real buyer has opened one of these pages yet.</p></li></ol>
+<aside><p>That’s the question. Is this the direction, or should we try something else?</p><p>If it’s yes, I need three things from you. What you’d change on the page. How your five stages map to it. And three real calls, so we can test it with real buyers before every rep has it.</p></aside></section>
+
+</div><div id=bar></div><div id=help>→ next · R replay · P speaker notes · F full screen</div>
+<script>
+const S=[...document.querySelectorAll('section')],stage=document.getElementById('stage'),bar=document.getElementById('bar'),help=document.getElementById('help'),ch='BroadcastChannel'in window?new BroadcastChannel('todd-deck'):null;
+const notes=new URLSearchParams(location.search).has('notes');let i=Math.min(S.length,Math.max(1,parseInt(location.hash.slice(1))||1))-1;
+const play=()=>S.forEach((s,k)=>{const v=s.querySelector('video');if(!v)return;if(k===i){v.currentTime=0;v.play().catch(()=>{})}else v.pause()});
+function go(n,from){n=Math.max(0,Math.min(S.length-1,n));if(n===i&&from!=='init')return;i=n;history.replaceState(null,'',location.search+'#'+(i+1));if(notes)return show();S.forEach((s,k)=>s.classList.toggle('on',k===i));bar.style.width=(i+1)/S.length*100+'%';play();if(from!=='ch')ch&&ch.postMessage({go:i})}
+if(notes){document.body.className='notes';const d=document.body.appendChild(document.createElement('div'));d.id='pres';const t0=Date.now();var show=()=>{d.innerHTML=`<small>${i+1} of ${S.length} · <span id=clk></span></small><h3>${S[i].dataset.t}</h3>${S[i].querySelector('aside').innerHTML}<footer>${S[i+1]?'Next: '+S[i+1].dataset.t:'Last slide'}</footer>`};
+ show();const tick=()=>{const s=(Date.now()-t0)/1000|0,c=document.getElementById('clk');if(c)c.textContent=(s/60|0)+':'+String(s%60).padStart(2,'0')};setInterval(tick,500);ch.onmessage=e=>{if('go'in e.data){i=e.data.go;show();tick()}};ch.postMessage({hi:1});addEventListener('keydown',e=>{const k=key(e);if(k)ch.postMessage({step:k})})}
+else if(innerWidth<700&&innerHeight>innerWidth){document.body.classList.add('stack');const fit=()=>{const k=innerWidth/1920;document.querySelectorAll('.fit').forEach(f=>{f.style.height=1080*k+'px';f.firstChild.style.transform=`scale(${k})`})};S.forEach(s=>{const f=document.createElement('div');f.className='fit';s.replaceWith(f);f.append(s);const v=s.querySelector('video');if(v){v.controls=true;v.loop=true;new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.6}).observe(v)}});fit();addEventListener('resize',fit)}
+else{const fit=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`scale(${k}) translate(-50%,-50%)`};fit();addEventListener('resize',fit);go(i,'init');setTimeout(()=>help.style.opacity=0,6000);
+ addEventListener('keydown',e=>{const k=key(e);if(k){e.preventDefault();go(i+k);return}const c=e.key.toLowerCase();if(e.metaKey||e.ctrlKey)return;if(c==='r')play();if(c==='f')document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();if(c==='p')open(location.pathname+'?notes=1#'+(i+1),'deck-notes','width=940,height=760')});
+ addEventListener('click',e=>go(i+(e.clientX<innerWidth*.25?-1:1)));addEventListener('hashchange',()=>go((parseInt(location.hash.slice(1))||1)-1));if(ch)ch.onmessage=e=>{if('step'in e.data)go(i+e.data.step);if('hi'in e.data)ch.postMessage({go:i})}}
+function key(e){return['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)?1:['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)?-1:0}
+</script></body></html>
